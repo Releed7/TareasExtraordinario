@@ -1,0 +1,30 @@
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones main
+INFO: Inicio de la aplicaci贸n
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones main
+CONFIG: Archivo configurado: calificaciones.txt
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+FINE: Archivo abierto correctamente
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+FINE: Calificaci贸n v谩lida: 85
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+FINE: Calificaci贸n v谩lida: 90
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+WARNING: Dato no num茅rico: abc
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+FINE: Calificaci贸n v谩lida: 78
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+WARNING: Valor fuera de rango: 110
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+FINE: Calificaci贸n v谩lida: 72
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+WARNING: Valor fuera de rango: -5
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+FINE: Calificaci贸n v谩lida: 95
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+INFO: Registros procesados: 8
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+INFO: Registros inv谩lidos: 3
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones procesarArchivo
+INFO: Promedio: 84.0
+dic. 09, 2026 7:13:59 P.燤. ProcesadorCalificaciones main
+INFO: Fin de la aplicaci贸n
